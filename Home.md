@@ -36,7 +36,7 @@ Many guys have shown interest in building kernel, especially if you have a keen 
 2. A PC/Cloud Computer running Linux OS (Ubuntu/ArchLinux/*) ( IDC/IDK anything about WSL2 )
 3. A better processor ( better the processor, lower the compile times )
 4. Around 15 GB  free space
-5. Brains and patience. Always remember, Google is your best friend.
+5. Brains and patience. Always remember, Google is your best friend. You should have some experience with Linux environment and you are aware of how to run a command and can differentiate commands.
 
 #### Preparing the Build Environment
 
@@ -72,7 +72,7 @@ After cloning successfully, you will have the sources in `msm-4.14` folder. The 
 
 The building part is the easiest part here, since you are going to use my script to accomplish the task smoothly.
 
-1. Change directory to `msm-14` folder. This is what you call `root` folder.
+1. Change directory to `msm-4.14` folder. This is what you call `root` folder.
 2. Grab my latest kernel building script from GitHub
 `curl https://raw.githubusercontent.com/Panchajanya1999/myscripts/master/kernel.sh > kernel.sh`
 3. Edit few parameters in the build script. Open the script `kernel.sh` using a text editor of your choice and
