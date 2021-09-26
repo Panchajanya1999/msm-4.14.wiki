@@ -66,8 +66,32 @@ Run the following command to clone the source locally.
 
 After cloning successfully, you will have the sources in `msm-4.14` folder. The inside of the folder looks like this -
 
-![](https://imgur.com/gallery/h3Nn43g)
+![](https://imgur.com/gallery/h3Nn43g)[Imgur](https://imgur.com/gallery/h3Nn43g)
 
+#### Building 
+
+The building part is the easiest part here, since you are going to use my script to accomplish the task smoothly.
+
+1. Change directory to `msm-14` folder. This is what you call `root` folder.
+2. Grab my latest kernel building script from GitHub
+`curl https://raw.githubusercontent.com/Panchajanya1999/myscripts/master/kernel.sh > kernel.sh`
+3. Edit few parameters in the build script. Open the script `kernel.sh` using a text editor of your choice and
+
+   3.a. > Check Line 55 and put your name there. Looks cool and you can flex easily ;)
+
+   3.b. > Check Line 85 and change `PTTG=1` to `PTTG=0`. This will not push zip anywhere unless you have a different setup.
+
+   3.c. > Check Line 110 and set `SIGN=1` to `SIGN=0`.
+
+4. Run the script. `bash kernel.sh` will start building the kernel. Sit back and enjoy because this will download toolchains, flasher and few scripts. Everything in this point depends on your internet speed.
+5. If the build is successful, obtain the kernel zip from `AnyKernel3` folder inside root directory. At this point, I guess you know how the kernel zip looks like.
+5. Flash the zip and enjoy your newly built kernel.
+
+***
+### Contributing
+***
+
+Will be written later.
 
 
 
