@@ -9,7 +9,7 @@ We are going to cover up the following things -
          - Building from source
          - Contributing
 ***
-### Installation ( Only for R AOSP )
+### Installation ( Only for R - S AOSP )
 ***
 
 This section describes how to flash the kernel zip.
